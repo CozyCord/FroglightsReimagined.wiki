@@ -74,4 +74,12 @@ You can "dye" to receive the Vanilla Froglights as well! Just use their crafting
 
 ---
 
+# Planned Future Additions
+
+* Froglight Lanterns
+* Froglight Lamps
+* Other variants of Froglights
+* Frog Integration
+* More!
+
 ![alt](https://cdn.modrinth.com/data/cached_images/2c57361305dc37987286bd9b8c7c6b866b78ac36.png)
