@@ -17,7 +17,9 @@
 The Froglights crafting recipe works for all dyeable colors.
 
 Top Row: [Dyed Glass Pane] [Paper] [Dyed Glass Pane]
+
 Middle Row: [Paper] [Any Candle] [Paper]
+
 Bottom Row: [Dyed Glass Pane] [Paper] [Dyed Glass Pane]
 
 ---
@@ -30,17 +32,24 @@ The Vanilla Froglights are craftable as well!
 
 ## Ochre:
 Top Row:      [Glowstone Dust]    [Paper]         [Glowstone Dust]
+
 Middle Row:   [Paper]             [Any Candle]    [Paper]
+
 Bottom Row:   [Glowstone Dust]    [Paper]         [Glowstone Dust]
+
 
 ## Verdant:
 Top Row:       [Kelp]     [Paper]          [Kelp]
+
 Middle Row:    [Paper]    [Any Candle]    [Paper]
+
 Bottom Row:    [Kelp]     [Paper]         [Kelp]
 
 ## Pearlescent:
 Top Row:       [Amethyst Shard]     [Paper]         [Amethyst Shard]
+
 Middle Row:    [Paper]              [Any Candle]    [Paper]
+
 Bottom Row:    [Amethyst Shard]     [Paper]         [Amethyst Shard]
 
 ---
