@@ -8,6 +8,8 @@
 
 ![alt](https://cdn.modrinth.com/data/t9byj1DE/images/d2cb43d167a5cbe1374bf6adf504811351aa7bfe.png)
 
+![alt](https://cdn.modrinth.com/data/cached_images/b4a36841c1b83169a437266db77ffa464196e90f.png)
+
 ---
 
 # Froglights Crafting Recipe
