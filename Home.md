@@ -68,7 +68,9 @@ Bottom Row:    [Amethyst Shard]     [Paper]         [Amethyst Shard]
 
 ![alt](https://cdn.modrinth.com/data/t9byj1DE/images/e05e7ac25c7c110558584780c31ac6a6df9a2601.png)
 
-You can dye each Froglight Interchangeably! Just take whatever dye to your already crafted Froglights, and dye them whatever color you like!
+![alt](https://cdn.modrinth.com/data/cached_images/1aeea50b33d8526f01542a1790706ee608cb8319.png)
+
+You can dye each Froglight and Froglight Lantern Interchangeably! Just take whatever dye to your already crafted Froglights/Lanterns, and dye them whatever color you like!
 
 ---
 
