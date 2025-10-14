@@ -28,7 +28,7 @@ Bottom Row: [Dyed Glass Pane] [Paper] [Dyed Glass Pane]
 
 # Froglight Lanterns Crafting Recipe
 
-![alt](https://cdn.modrinth.com/data/cached_images/42e7fab74686be5b84b1cb73a2e74e72718b53c7.png)
+![alt](https://cdn.modrinth.com/data/t9byj1DE/images/bde9d6eee3e18dc7a1481ba0aaad12680a87c7dc.png)
 
 The Froglight Lanterns crafting recipe works for all dyeable colors.
 
